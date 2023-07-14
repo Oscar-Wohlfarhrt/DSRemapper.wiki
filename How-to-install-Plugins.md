@@ -14,7 +14,7 @@ This subfolders are automatically generated and are used ONLY for organization p
 
 ## Installing a plugin
 
-With the above, installing a plugin is as simple as copying it anywhere inside the Plugins folder, along with their respective dependencies.
+With the above said, installing a plugin is as simple as copying it anywhere inside the Plugins folder, along with their respective dependencies.
 
 Another thing to keep in mind, is that some dlls, that serve as a dependency for some plugins, will not be recognized by the application. In this case, a warning will appear in the application console, notifying that it could not load the dll. If that dll is a dependency or a part of the plugin, ignore the warning.
 
