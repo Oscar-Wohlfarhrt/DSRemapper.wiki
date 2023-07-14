@@ -54,19 +54,41 @@ Where:
 This is the most difficult part of this guide, so we won't go into too much detail, as this depends on the installed output plugins. 
 For the moment is enough with knowing how to create one.
 
+### Standard sentences
 To create the controller we will use the `Emulated` global variable.
 The sentence is:
 ```lua
 [controller name] = Emulated.CreateController([controller path])
 ```
+Where:
+- [controller name]: Is the id name you want to give to access the controller
+- [controller path]: Is the id of the emulated controller (I call it path, since its structure may resemble that of a computer file system)
+
+The next step is to connect the controller with the following sentence:
+```lua
+[controller name].Connect()
+```
+
+This step is for practicality. Finally, we create a shortcut to the state of the controller, to write less and make it easier.
+```lua
+[state name] = [controller name].state
+```
+Entonces en ves de escribir `[controller name].state`, simplemente escribimos `[state name]`
+
+### Full statement sample
 
 Full statement will be something like this:
 ```lua
-ctrl1 = Emulated.CreateController("VJoy")
+ctrl1 = Emulated.CreateController("ViGEm/Xbox")
 ctrl1.Connect()
 state1 = ctrl1.state
 ```
+For this case we will use the Xbox controller provided by the ViGEm output plugin (it is required to be installed for this statement to run correctly).
 
 # Creating the first Lua Remap Profile
 
-For this, we will use three of the above functions (`SetAxis`, `SetButtons` and `SetPovs`).
+For this, we will use three of the above functions (`SetAxis`, `SetButtons` and `SetPovs`) and make the following code inside a .lua file on the Profile folder.
+
+```lua
+
+```
