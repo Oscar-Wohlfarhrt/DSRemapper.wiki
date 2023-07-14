@@ -1,6 +1,6 @@
 ## Installing DSRemapper
 
-To install DSRemapper you need to download DSRemapper.zip from the [lastet release]() in this github repository
+To install DSRemapper you need to download DSRemapper.zip from the [lastet release](https://github.com/Oscar-Wohlfarhrt/DSRemapper/releases/) in this github repository
 
 After that, you can simply unzip the app inside a folder and find the DSRemapper.exe file.
 
