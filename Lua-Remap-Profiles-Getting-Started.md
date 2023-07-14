@@ -38,7 +38,7 @@ Where:
 ```
 Where:
 - [state]: Is the name of the input state structure of the emulated controller.
-- [sliders array]: Is an array with the physical device sliders (similar to axis, more details later).
+- [sliders array]: Is an array with the physical device sliders (similar to axis, more details in [Basic actions section]()).
 
 ### SetTouchs function
 *I don't know why I put this. A feature for the future, I guess*
@@ -90,5 +90,21 @@ For this case we will use the Xbox controller provided by the ViGEm output plugi
 For this, we will use three of the above functions (`SetAxis`, `SetButtons` and `SetPovs`) and make the following code inside a .lua file on the Profile folder.
 
 ```lua
+--Emulated controller creation
+ctrl1 = Emulated.CreateController("ViGEm/Xbox")
+ctrl1.Connect()
+state1 = ctrl1.state
 
+--Remap function
+function Remap(input)
+    state1.SetAxis(input.Axis) --Emulated axis set
+    state1.SetPovs(input.Povs) --Emulated Povs set
+    state1.SetButtons(input.Buttons) --Emulated Buttons set
+    
+    ctrl1.Update() --Call to update emulated controller state
+end
 ```
+
+The `ctrl1.Update()` sentence is required to make the emulated controller to change it's state with the values setted previously.
+
+With this code, you can remap a controller to an emulated one without much trouble, however this will work fine for a DualShock 4. Other controllers may not remap correctly, for that reason I recommend you to see the [next page of the wiki]().
