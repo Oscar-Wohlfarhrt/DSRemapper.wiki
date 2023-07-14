@@ -11,6 +11,12 @@ Lua was chosen because of its simplicity for those who speak english. For the an
 Another easier way is to download and use profiles of other users.
 Some standard profiles can be finded [here]().
 
+## Remap profile file
+
+To start creating a lua remap profile, first you need to create a file with the lua extension (.lua file). This is intended to filter the remappers with the file extension, for that reason the Lua Interpreter Plugin only recognise .lua files. DSRemapper will not load any other file with that plugin unless it have the lua extension. Same applies for other remap plugins.
+
+This file also needs to be located on the Profiles folder located inside the DSRemapper folder located in the user Documents folder (default path: %UserProfile%\Documents). If the folder doesn't exists, first run DSRemapper.
+
 ## Basic structure of remap profile
 
 The structure of the profile is simple, it consists of a code responsible of configuring everything and a function responsible of remapping the controller.
