@@ -75,7 +75,7 @@ end
 ```
 
 ## Also check
-- [Getting started]()
+- [Getting started](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/Lua-Remap-Profiles-Getting-Started)
 - [Basic actions]()
 - [Advanced behavior]() (Comming soon)
 - [Sample plugins]()
