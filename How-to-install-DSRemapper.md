@@ -12,7 +12,9 @@ You will need to have the .NET 7.0 Desktop Runtime installed, otherwise when you
 
 ## Third party drivers
 
-### ViGEm
+For the two output plugins provided on this repository you will need the following software.
+
+### ViGEm (for ViGEm plugin)
 
 Virtual Gamepad Emulation (ViGEm) makes it possible to emulate PlayStation 4 (DualShock 4) and Xbox 360 gamepads.
 
@@ -20,7 +22,7 @@ Virtual Gamepad Emulation (ViGEm) makes it possible to emulate PlayStation 4 (Du
 [Download Page](https://vigem.org/Downloads/) <br>
 [GitHub](https://github.com/ViGEm/ViGEm.github.io)
 
-### VJoy
+### VJoy (for VJoy plugin)
 
 Provides a default Direct Input gamepad emulation and gamepads can be customized.
 
