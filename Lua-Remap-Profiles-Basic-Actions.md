@@ -2,6 +2,8 @@
 
 ## Important
 
+### Note: In case you have errors with the code blocks provided in this page, check the [Advanced behavior page]() (Coming Soon) before raising an issue.
+
 For this section we will use the standard format described below:
 
 - For emulated state variable we will use `state` (replace for the emulated controller state name)
@@ -93,4 +95,4 @@ else
     state.Sliders[index] = 0 --"0" can be replaced with any number with a decimal point or a variable name
 end
 ```
-Note: repeate the same block, but with a negative number on the button pressed code, to set a negative slider value
+Note: repeate the same block, but with a negative number on the button pressed code, to set a negative slider value (depending on the emulated controller a negative number can be the same as 0 if emulated controller isn't calibrated correctly, case of VJoy emulated controllers)
