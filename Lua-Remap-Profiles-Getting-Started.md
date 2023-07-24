@@ -38,7 +38,7 @@ Where:
 ```
 Where:
 - [state]: Is the name of the input state structure of the emulated controller.
-- [sliders array]: Is an array with the physical device sliders (similar to axis, more details in [Basic actions section]()).
+- [sliders array]: Is an array with the physical device sliders (similar to axis, more details in [Advanced behavior page]()).
 
 ### SetTouchs function
 *I don't know why I put this. A feature for the future, I guess*
@@ -47,7 +47,7 @@ Where:
 ```
 Where:
 - [state]: Is the name of the input state structure of the emulated controller.
-- [touchs array]: Is an array with the physical device touchpads (this are the touchpads found on a DualShock4 gamepad, more details in [Advanced behavior]() section).
+- [touchs array]: Is an array with the physical device touchpads (this are the touchpads found on a DualShock4 gamepad, more details in [Advanced behavior page]()).
 
 ## Creating a emulated controller
 
@@ -107,4 +107,4 @@ end
 
 The `ctrl1.Update()` sentence is required to make the emulated controller to change it's state with the values setted previously.
 
-With this code, you can remap a controller to an emulated one without much trouble, however this will work fine for a DualShock 4. Other controllers may not remap correctly, for that reason I recommend you to see the [next page of the wiki]().
+With this code, you can remap a controller to an emulated one without much trouble, however this will work fine for a DualShock 4. Other controllers may not remap correctly, for that reason I recommend you to see the [next page of the wiki](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/Lua-Remap-Profiles-Basic-Actions).
