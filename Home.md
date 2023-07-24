@@ -8,7 +8,7 @@ Welcome to DSRemapper Wiki, here you can find how to use the application with th
 - [Understanding the interface](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/Understanding-the-interface)
 - [How to create Lua Profiles (Lua Interpreter Plugin)](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/How-to-create-Lua-Profiles)
   - [Getting started](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/Lua-Remap-Profiles-Getting-Started)
-  - [Basic actions]()
+  - [Basic actions](https://github.com/Oscar-Wohlfarhrt/DSRemapper/wiki/Lua-Remap-Profiles-Basic-Actions)
   - [Advanced behavior]() (Comming soon)
   - [Sample plugins]()
 
